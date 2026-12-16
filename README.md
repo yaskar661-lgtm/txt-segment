@@ -1,2 +1,2 @@
 # txt-segment
-Please no suspending from my user.
+All segments compressed from txt.
