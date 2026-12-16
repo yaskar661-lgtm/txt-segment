@@ -1,0 +1,8 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA-SEQUENCE:468359
+#EXT-X-DISCONTINUITY-SEQUENCE:4084
+#EXT-X-TARGETDURATION:10
+#EXTINF:10.000000,
+https://github.com/yaskar661-lgtm/txt-segment/raw/refs/heads/main/minikago_cocuk_720p-1797342130000.txt
+#EXT-X-ENDLIST
